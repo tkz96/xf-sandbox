@@ -10,4 +10,6 @@ describe("calculator", () => {
   test("raises a base to a positive exponent", () => expect(power(2, 10)).toBe(1024));
   test("raises a base to the zero exponent", () => expect(power(5, 0)).toBe(1));
   test("raises a base to a negative exponent", () => expect(power(2, -1)).toBe(0.5));
+  test("refuses a fractional exponent", () =>
+    expect(() => power(4, 0.5)).toThrow("Fractional exponent"));
 });

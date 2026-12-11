@@ -19,7 +19,8 @@ export function divide(a: number, b: number): number {
   return a / b;
 }
 
-/** Raises base to the given exponent. */
+/** Raises base to the given integer exponent. Throws on a fractional exponent. */
 export function power(base: number, exponent: number): number {
+  if (!Number.isInteger(exponent)) throw new Error("Fractional exponent");
   return base ** exponent;
 }
