@@ -18,3 +18,8 @@ export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
   return a / b;
 }
+
+/** Raises base to the given exponent. */
+export function power(base: number, exponent: number): number {
+  return base ** exponent;
+}
